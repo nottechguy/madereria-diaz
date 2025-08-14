@@ -209,7 +209,7 @@ input:focus, select:focus, textarea:focus {
 .text-primary { font-weight: 500; }
 .text-secondary { font-size: 0.9em; color: var(--text-secondary); margin-top: 4px; display: flex; align-items: center; gap: 8px; }
 .item-subtotal { font-size: 1.1em; font-weight: 600; color: var(--text-primary); white-space: nowrap; }
-.cantidad-input-list { width: 55px; text-align: center; }
+.cantidad-input-list { width: 75px; text-align: left; }
 .item-actions .btn-delete-item { background: none; border: none; padding: 8px; border-radius: 50%; cursor: pointer; display: flex; }
 .item-actions .btn-delete-item:hover { background-color: #f1f1f1; }
 .item-actions .btn-delete-item svg { fill: #6c757d; transition: fill 0.2s; }
